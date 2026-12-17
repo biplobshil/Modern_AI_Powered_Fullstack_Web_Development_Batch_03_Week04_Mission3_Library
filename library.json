@@ -1,0 +1,35 @@
+{
+  "books": [
+    {
+      "title": "Pather Panchali",
+      "author": "Bibhutibhushan Bandyopadhyay",
+      "copies": 1
+    },
+    {
+      "title": "Himu",
+      "author": "Humayun Ahmed",
+      "copies": 1
+    },
+    {
+      "title": "Feluda Samagra",
+      "author": "Satyajit Ray",
+      "copies": 1
+    }
+  ],
+  "members": [
+    {
+      "name": "Karim",
+      "type": "member",
+      "borrowed": [],
+      "total_fine": 30
+    },
+    {
+      "name": "Nila",
+      "type": "student",
+      "borrowed": [
+        "Pather Panchali"
+      ],
+      "total_fine": 15.0
+    }
+  ]
+}

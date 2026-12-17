@@ -1,0 +1,9 @@
+2026-12-17 21:21 | INFO | BORROW | Nila | Himu
+2026-12-17 21:21 | WARNING | BookNotAvailable: Himu is not in the library right now
+2026-12-17 21:22 | INFO | BORROW | Nila | Pather Panchali
+2026-12-17 21:23 | WARNING | LimitExceeded: Nila cannot borrow more than 2 books at a time
+2026-12-17 21:25 | WARNING | NotBorrowed: Karim has not borrowed Feluda Samagra
+2026-12-17 21:25 | WARNING | NotBorrowed: Nila has not borrowed Feluda Samagra
+2026-12-17 21:26 | INFO | RETURN | Nila | Himu | 20 days | fine Tk 15
+2026-12-17 21:26 | INFO | BORROW | Karim | Feluda Samagra
+2026-12-17 21:26 | INFO | RETURN | Karim | Feluda Samagra | 20 days | fine Tk 30
